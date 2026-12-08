@@ -1,0 +1,81 @@
+{
+  "launcher": {
+    "version": "1.5.0",
+    "url": "https://github.com/TU_USUARIO/mis-modpacks/releases/download/launcher-1.5.0/MiLauncher-1.5.0.zip",
+    "sha256": ""
+  },
+  "modpacks": [
+    {
+      "id": "pack-tecnico",
+      "nombre": "Pack Técnico",
+      "descripcion": "Create, Mekanism y más. El pack del servidor de los parceros.",
+      "version": "1.0.1",
+      "novedades": "Se añadió JEI y se actualizó Create. Arreglado el lag en las granjas.",
+      "minecraft": "1.20.1",
+      "loader": "forge",
+      "loaderVersion": "47.3.0",
+      "servidor": "tu-tunel.gl.joinmc.link",
+      "modo": "zip",
+      "url": "https://github.com/TU_USUARIO/mis-modpacks/releases/download/pack-tecnico-1.0.1/pack-tecnico.zip",
+      "sha256": "",
+      "limpiar": [
+        "mods",
+        "config"
+      ],
+      "obligatoria": false,
+      "ramRecomendadaMb": 6144,
+      "mods": [
+        {
+          "nombre": "Create",
+          "version": "0.5.1.f",
+          "archivo": "create-1.20.1-0.5.1.f.jar"
+        },
+        {
+          "nombre": "Just Enough Items",
+          "version": "15.2.0.27",
+          "archivo": "jei-1.20.1-forge-15.2.0.27.jar"
+        },
+        {
+          "nombre": "Mekanism",
+          "version": "10.4.5",
+          "archivo": "Mekanism-1.20.1-10.4.5.20.jar"
+        }
+      ],
+      "color": "#FF8A00",
+      "color2": "#FF2E55",
+      "fondo": "https://github.com/TU_USUARIO/mis-modpacks/releases/download/fondos/tecnico.mp4",
+      "soloPrimeraVez": [
+        "options.txt",
+        "optionsof.txt",
+        "config/jei/"
+      ]
+    },
+    {
+      "id": "fabric-optimizado",
+      "nombre": "Fabric Optimizado",
+      "descripcion": "Sodium, Lithium e Iris: más FPS y shaders. Se actualiza mod por mod.",
+      "version": "1.0.0",
+      "novedades": "",
+      "minecraft": "1.21.1",
+      "loader": "fabric",
+      "loaderVersion": "",
+      "servidor": "",
+      "modo": "mods",
+      "url": "",
+      "ramRecomendadaMb": 4096,
+      "mods": [
+        {
+          "nombre": "Sodium",
+          "version": "mc1.21.1-0.6.0",
+          "archivo": "sodium-fabric-0.6.0+mc1.21.1.jar",
+          "url": "https://cdn.modrinth.com/data/AANobbMI/versions/EJEMPLO/sodium-fabric-0.6.0%2Bmc1.21.1.jar",
+          "sha1": "",
+          "tamano": 0
+        }
+      ],
+      "color": "#00D4A6",
+      "color2": "#6447FF",
+      "fondo": ""
+    }
+  ]
+}
