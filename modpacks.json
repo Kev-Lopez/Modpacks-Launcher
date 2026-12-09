@@ -6,40 +6,24 @@
   },
   "modpacks": [
     {
-      "id": "pack-tecnico",
-      "nombre": "Pack Técnico",
-      "descripcion": "Create, Mekanism y más. El pack del servidor de los parceros.",
+      "id": "QOL Modpack",
+      "nombre": "Vanilla Renovated",
+      "descripcion": "Mods de animaciones, interacciones, biomas, ambiente y QOL en general.",
       "version": "1.0.1",
-      "novedades": "Se añadió JEI y se actualizó Create. Arreglado el lag en las granjas.",
-      "minecraft": "1.20.1",
-      "loader": "forge",
+      "novedades": "",
+      "minecraft": "1.21.1",
+      "loader": "fabric",
       "loaderVersion": "47.3.0",
       "servidor": "tu-tunel.gl.joinmc.link",
       "modo": "zip",
-      "url": "https://github.com/TU_USUARIO/mis-modpacks/releases/download/pack-tecnico-1.0.1/pack-tecnico.zip",
+      "url": "https://github.com/Kev-Lopez/Modpacks-Launcher/releases/download/Modpack/QOL.Modpack.zip",
       "sha256": "",
       "limpiar": [
         "mods",
         "config"
       ],
       "obligatoria": false,
-      "ramRecomendadaMb": 6144,
-      "mods": [
-        {
-          "nombre": "Create",
-          "version": "0.5.1.f",
-          "archivo": "create-1.20.1-0.5.1.f.jar"
-        },
-        {
-          "nombre": "Just Enough Items",
-          "version": "15.2.0.27",
-          "archivo": "jei-1.20.1-forge-15.2.0.27.jar"
-        },
-        {
-          "nombre": "Mekanism",
-          "version": "10.4.5",
-          "archivo": "Mekanism-1.20.1-10.4.5.20.jar"
-        }
+      "ramRecomendadaMb": 6144
       ],
       "color": "#FF8A00",
       "color2": "#FF2E55",
@@ -77,5 +61,6 @@
       "color2": "#6447FF",
       "fondo": ""
     }
+    
   ]
 }
