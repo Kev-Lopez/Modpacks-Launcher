@@ -1,66 +1,29 @@
 {
-  "launcher": {
-    "version": "1.5.0",
-    "url": "https://github.com/TU_USUARIO/mis-modpacks/releases/download/launcher-1.5.0/MiLauncher-1.5.0.zip",
-    "sha256": ""
-  },
   "modpacks": [
     {
-      "id": "QOL Modpack",
+      "id": "qol-modpack",
       "nombre": "Vanilla Renovated",
       "descripcion": "Mods de animaciones, interacciones, biomas, ambiente y QOL en general.",
       "version": "1.0.1",
       "novedades": "",
       "minecraft": "1.21.1",
       "loader": "fabric",
-      "loaderVersion": "47.3.0",
-      "servidor": "tu-tunel.gl.joinmc.link",
+      "loaderVersion": "",
+      "servidor": "",
       "modo": "zip",
       "url": "https://github.com/Kev-Lopez/Modpacks-Launcher/releases/download/Modpack/QOL.Modpack.zip",
       "sha256": "",
-      "limpiar": [
-        "mods",
-        "config"
-      ],
-      "obligatoria": false,
-      "ramRecomendadaMb": 6144
-      ],
-      "color": "#FF8A00",
-      "color2": "#FF2E55",
-      "fondo": "https://github.com/TU_USUARIO/mis-modpacks/releases/download/fondos/tecnico.mp4",
+      "limpiar": ["mods", "config"],
       "soloPrimeraVez": [
         "options.txt",
-        "optionsof.txt",
-        "config/jei/"
-      ]
-    },
-    {
-      "id": "fabric-optimizado",
-      "nombre": "Fabric Optimizado",
-      "descripcion": "Sodium, Lithium e Iris: más FPS y shaders. Se actualiza mod por mod.",
-      "version": "1.0.0",
-      "novedades": "",
-      "minecraft": "1.21.1",
-      "loader": "fabric",
-      "loaderVersion": "",
-      "servidor": "",
-      "modo": "mods",
-      "url": "",
-      "ramRecomendadaMb": 4096,
-      "mods": [
-        {
-          "nombre": "Sodium",
-          "version": "mc1.21.1-0.6.0",
-          "archivo": "sodium-fabric-0.6.0+mc1.21.1.jar",
-          "url": "https://cdn.modrinth.com/data/AANobbMI/versions/EJEMPLO/sodium-fabric-0.6.0%2Bmc1.21.1.jar",
-          "sha1": "",
-          "tamano": 0
-        }
+        "config/sodium-options.json",
+        "config/iris.properties"
       ],
-      "color": "#00D4A6",
-      "color2": "#6447FF",
+      "obligatoria": false,
+      "ramRecomendadaMb": 6144,
+      "color": "#FF8A00",
+      "color2": "#FF2E55",
       "fondo": ""
     }
-    
   ]
 }
